@@ -42,7 +42,7 @@ FormWindow::FormWindow(QWidget *parent)
     m_ageRow->setContentsMargins(0, 0, 0, 0);
     m_ageRow->addWidget(&m_age);
     m_ageRow->addStretch(1);
-    m_form->addRow(QStringLiteral("&Возраст:"), m_ageRow);
+    m_form->addRow(QStringLiteral("Возраст:"), m_ageRow);
     m_country = new QComboBox(this);
     m_country->setObjectName("country");
     m_country->addItems({QStringLiteral("Россия"), QStringLiteral("Беларусь"),

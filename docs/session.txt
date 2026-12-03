@@ -1,0 +1,108 @@
+********* Start testing of Checks *********
+Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 10
+PASS   : Checks::initTestCase()
+QDEBUG : Checks::resizePoliciesAndMargins() [CREATE] "name"
+QDEBUG : Checks::resizePoliciesAndMargins() [CREATE] "email"
+QDEBUG : Checks::resizePoliciesAndMargins() [CREATE] "age"
+QDEBUG : Checks::resizePoliciesAndMargins() [CREATE] "description"
+QDEBUG : Checks::resizePoliciesAndMargins() [MARGIN] comfortable: margins=24 spacing=12 formSpacing=8
+QDEBUG : Checks::resizePoliciesAndMargins() [INIT] AdaptiveForm ready
+QWARN  : Checks::resizePoliciesAndMargins() This plugin does not support propagateSizeHints()
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] window QSize(560, 620) description QSize(446, 278)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "name" QSize(446, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "email" QSize(446, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "age" QSize(108, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "description" QSize(444, 276)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "name" QSize(726, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "email" QSize(726, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "description" QSize(724, 456)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] window QSize(840, 800) description QSize(726, 458)
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "name" "Expanding" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "email" "Expanding" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "age" "Fixed" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "country" "Expanding" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "description" "Expanding" "Expanding"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "agree" "Fixed" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "name" current QSize(726, 24) hint QSize(108, 24) minimumHint QSize(30, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "email" current QSize(726, 24) hint QSize(108, 24) minimumHint QSize(30, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "age" current QSize(108, 24) hint QSize(108, 24) minimumHint QSize(30, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "country" current QSize(726, 24) hint QSize(82, 24) minimumHint QSize(82, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "description" current QSize(726, 458) hint QSize(256, 192) minimumHint QSize(70, 70)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "agree" current QSize(155, 22) hint QSize(155, 22) minimumHint QSize(155, 22)
+QDEBUG : Checks::resizePoliciesAndMargins() [TOGGLE] description vertical "Fixed"
+QWARN  : Checks::resizePoliciesAndMargins() This plugin does not support propagateSizeHints()
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "description" QSize(724, 190)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] window QSize(840, 950) description QSize(726, 192)
+QDEBUG : Checks::resizePoliciesAndMargins() [TOGGLE] description vertical "Expanding"
+QWARN  : Checks::resizePoliciesAndMargins() This plugin does not support propagateSizeHints()
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "description" QSize(724, 606)
+QDEBUG : Checks::resizePoliciesAndMargins() [TOGGLE] age horizontal "Expanding"
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "age" QSize(726, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "name" QSize(886, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "email" QSize(886, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "age" QSize(886, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "description" QSize(884, 456)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] window QSize(1000, 800) description QSize(886, 458)
+QDEBUG : Checks::resizePoliciesAndMargins() [TOGGLE] age horizontal "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "age" QSize(108, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [MARGIN] compact: margins=8 spacing=4
+QWARN  : Checks::resizePoliciesAndMargins() This plugin does not support propagateSizeHints()
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "name" QSize(922, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "email" QSize(922, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "description" QSize(920, 540)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "name" QSize(482, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "email" QSize(482, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "description" QSize(480, 360)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] window QSize(560, 620) description QSize(482, 362)
+QDEBUG : Checks::resizePoliciesAndMargins() [MARGIN] comfortable: margins=24 spacing=12 formSpacing=8
+QWARN  : Checks::resizePoliciesAndMargins() This plugin does not support propagateSizeHints()
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "name" QSize(446, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "email" QSize(446, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "description" QSize(444, 276)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "name" QSize(726, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "email" QSize(726, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] "description" QSize(724, 456)
+QDEBUG : Checks::resizePoliciesAndMargins() [RESIZE] window QSize(840, 800) description QSize(726, 458)
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "name" "Expanding" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "email" "Expanding" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "age" "Fixed" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "country" "Expanding" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "description" "Expanding" "Expanding"
+QDEBUG : Checks::resizePoliciesAndMargins() [POLICY] "agree" "Fixed" "Fixed"
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "name" current QSize(726, 24) hint QSize(108, 24) minimumHint QSize(30, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "email" current QSize(726, 24) hint QSize(108, 24) minimumHint QSize(30, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "age" current QSize(108, 24) hint QSize(108, 24) minimumHint QSize(30, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "country" current QSize(726, 24) hint QSize(82, 24) minimumHint QSize(82, 24)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "description" current QSize(726, 458) hint QSize(256, 192) minimumHint QSize(70, 70)
+QDEBUG : Checks::resizePoliciesAndMargins() [SIZE] "agree" current QSize(155, 22) hint QSize(155, 22) minimumHint QSize(155, 22)
+PASS   : Checks::resizePoliciesAndMargins()
+QDEBUG : Checks::acceptAndCancel() [CREATE] "name"
+QDEBUG : Checks::acceptAndCancel() [CREATE] "email"
+QDEBUG : Checks::acceptAndCancel() [CREATE] "age"
+QDEBUG : Checks::acceptAndCancel() [CREATE] "description"
+QDEBUG : Checks::acceptAndCancel() [MARGIN] comfortable: margins=24 spacing=12 formSpacing=8
+QDEBUG : Checks::acceptAndCancel() [INIT] AdaptiveForm ready
+QWARN  : Checks::acceptAndCancel() This plugin does not support propagateSizeHints()
+QDEBUG : Checks::acceptAndCancel() [RESIZE] window QSize(560, 620) description QSize(446, 278)
+QDEBUG : Checks::acceptAndCancel() [RESIZE] "name" QSize(446, 24)
+QDEBUG : Checks::acceptAndCancel() [RESIZE] "email" QSize(446, 24)
+QDEBUG : Checks::acceptAndCancel() [RESIZE] "age" QSize(108, 24)
+QDEBUG : Checks::acceptAndCancel() [RESIZE] "description" QSize(444, 276)
+QDEBUG : Checks::acceptAndCancel() [ACTION] OK "Максим" "" "" "Россия" true
+QDEBUG : Checks::acceptAndCancel() [CREATE] "name"
+QDEBUG : Checks::acceptAndCancel() [CREATE] "email"
+QDEBUG : Checks::acceptAndCancel() [CREATE] "age"
+QDEBUG : Checks::acceptAndCancel() [CREATE] "description"
+QDEBUG : Checks::acceptAndCancel() [MARGIN] comfortable: margins=24 spacing=12 formSpacing=8
+QDEBUG : Checks::acceptAndCancel() [INIT] AdaptiveForm ready
+QWARN  : Checks::acceptAndCancel() This plugin does not support propagateSizeHints()
+QDEBUG : Checks::acceptAndCancel() [RESIZE] window QSize(560, 620) description QSize(446, 278)
+QDEBUG : Checks::acceptAndCancel() [RESIZE] "name" QSize(446, 24)
+QDEBUG : Checks::acceptAndCancel() [RESIZE] "email" QSize(446, 24)
+QDEBUG : Checks::acceptAndCancel() [RESIZE] "age" QSize(108, 24)
+QDEBUG : Checks::acceptAndCancel() [RESIZE] "description" QSize(444, 276)
+QDEBUG : Checks::acceptAndCancel() [ACTION] Cancel
+PASS   : Checks::acceptAndCancel()
+PASS   : Checks::cleanupTestCase()
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 108ms
+********* Finished testing of Checks *********
